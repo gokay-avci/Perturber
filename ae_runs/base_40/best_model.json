@@ -1,0 +1,5 @@
+{
+  "model_class": "TransformedEmulator",
+  "model_name": "GaussianProcessMatern32",
+  "repr": "<autoemulate.core.results.Result object at 0x12e046d80>"
+}

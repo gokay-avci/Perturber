@@ -1,0 +1,90 @@
+{
+  "base": "/Users/gokayavci/Desktop/6_goedecker/v2/clusters/base25.xyz",
+  "out_dir": "/Users/gokayavci/Desktop/6_goedecker/v2/ae_runs/mace_mp_latest",
+  "janus": {
+    "arch": "mace_mp",
+    "model": "small",
+    "device": "cpu",
+    "dtype": "float64",
+    "prefer_python": true,
+    "janus_bin": "janus"
+  },
+  "sampling": {
+    "sigma_min": 0.01,
+    "sigma_max": 0.5,
+    "n_sigma": 50,
+    "n_repeats": 25,
+    "max_disp": 0.8,
+    "dist": "normal",
+    "skew_alpha": 0.0,
+    "seed": 7,
+    "stable_drms_threshold": 0.2
+  },
+  "telemetry": {
+    "wall_s": 136.02235174179077,
+    "n_energy_calls": 1250,
+    "n_fail": 0,
+    "timing": {
+      "perturb_s": 0.21155023574829102,
+      "energy_s": 135.79080414772034,
+      "total_sim_s": 136.00235438346863
+    },
+    "energy_ev": {
+      "n": 1250.0,
+      "min": -476.0094904793412,
+      "mean": -185.5450821993711,
+      "p50": -198.73086163694975,
+      "p90": -86.76150485347952,
+      "max": 55.312892987097285,
+      "std": 72.4271194058733
+    },
+    "drms": {
+      "n": 1250.0,
+      "min": 0.015587246064096765,
+      "mean": 0.4063737167321537,
+      "p50": 0.43714571797807167,
+      "p90": 0.660075867528587,
+      "max": 0.7505502692859758,
+      "std": 0.2095170493694478
+    },
+    "dataset": {
+      "n_sigma_rows": 50,
+      "n_outputs": 3,
+      "outputs": [
+        "energy_ev_mean",
+        "drms_mean",
+        "stable_frac"
+      ],
+      "stable_drms_threshold": 0.2
+    }
+  },
+  "autoemulate": {
+    "forced_models": [
+      "GaussianProcessMatern32"
+    ],
+    "best_model": {
+      "repr": "<autoemulate.core.results.Result object at 0x130a71670>",
+      "model_class": "TransformedEmulator",
+      "model_name": "GaussianProcessMatern32"
+    },
+    "fit_wall_s": 10.19113278388977
+  },
+  "artifacts": {
+    "X_npy": "X.npy",
+    "Y_npy": "Y.npy",
+    "dataset_raw_csv": "dataset_raw.csv",
+    "dataset_agg_csv": "dataset_agg.csv",
+    "predictions_csv": "predictions.csv",
+    "best_model_json": "best_model.json",
+    "plots": [
+      "plot_drms_distribution_raw.png",
+      "plot_drms_mean_vs_sigma.png",
+      "plot_energy_distribution_raw.png",
+      "plot_energy_mean_vs_sigma.png",
+      "plot_energy_vs_drms_raw.png",
+      "plot_parity_drms_train.png",
+      "plot_parity_energy_train.png",
+      "plot_stable_frac_vs_sigma.png"
+    ]
+  }
+}

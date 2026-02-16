@@ -1,0 +1,22 @@
+{
+  "run_dir": "/Users/gokayavci/Desktop/6_goedecker/v2/ae_runs/n_25_high_var",
+  "out_dir": "/Users/gokayavci/Desktop/6_goedecker/v2/ae_runs/n_25_high_var/plots",
+  "inputs_found": {
+    "dataset_raw_csv": true,
+    "predictions_csv": true,
+    "run_summary_json": true
+  },
+  "stable_drms_threshold_used": 0.15,
+  "plots": [
+    "energy_distribution_by_sigma_bins_swapped_axes.png",
+    "energy_quantile_bands_vs_sigma.png",
+    "parity_drms_raw_vs_gp_mean.png",
+    "parity_energy_raw_vs_gp_mean.png",
+    "raw_drms_vs_sigma.png",
+    "raw_energy_vs_drms_coloured_by_sigma.png",
+    "raw_energy_vs_sigma.png",
+    "residuals_drms_raw_minus_gp_vs_sigma.png",
+    "residuals_energy_raw_minus_gp_vs_sigma.png",
+    "stable_frac_vs_sigma_raw.png"
+  ]
+}
