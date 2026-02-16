@@ -1,0 +1,8 @@
+ase
+autoemulate
+janus-core
+matplotlib
+numpy
+pandas
+torch
+scikit-learn

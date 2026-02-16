@@ -1,0 +1,49 @@
+[package]
+name = "fingerprint_tool"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Overlap-matrix fingerprints, distances, duplicate elimination, and stochastic perturbation generation for nanoclusters"
+
+[lib]
+name = "fingerprint_tool"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fingerprint_tool"
+path = "src/main.rs"
+
+[features]
+# Keep default feature set minimal.
+default = []
+
+# Enables parallel fingerprinting / penalty computations / perturbation generation.
+parallel = ["dep:rayon"]
+
+# Enables emitting JSON metadata alongside generated structures.
+metadata = ["dep:serde", "dep:serde_json"]
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+env_logger = "0.11"
+log = "0.4"
+nalgebra = { version = "0.33", features = ["std"] }
+
+# Optional parallelism
+rayon = { version = "1.10", optional = true }
+
+# Perturbation generation
+rand = "0.8"
+rand_distr = "0.4"
+
+# CLI progress bars / spinners
+indicatif = "0.17"
+
+# Optional metadata output
+serde = { version = "1.0", features = ["derive"], optional = true }
+serde_json = { version = "1.0", optional = true }
+
+[dev-dependencies]
+assert_cmd = "2.0"
+predicates = "3.1"

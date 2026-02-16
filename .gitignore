@@ -1,0 +1,13 @@
+target/
+ae_runs/
+perturbed/
+*.pyc
+__pycache__/
+*.npy
+*.csv
+*.png
+*.log
+*.xyz
+!clusters/*.xyz
+!posall.xyz
+!posinp.xyz
